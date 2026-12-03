@@ -1,2 +1,2 @@
 ### GET request for all patients
-GET http://localhost:4080/patients
+GET http://localhost:4004/api/patients
